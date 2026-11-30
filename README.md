@@ -22,20 +22,24 @@ Also certified: QuickBooks Online, forensic accounting, business analysis.
 
 ### 🧾 What I Do for Australian Businesses
 
-| Area | What it covers |
-|---|---|
-| Monthly bookkeeping & reconciliation | Bank feeds reconciled, P&L and balance sheet every month |
-| BAS & GST | BAS prepared from reconciled books, ready for the tax agent |
-| Payroll & Single Touch Payroll | Pay runs, STP reporting, super |
-| Automation & custom tools | Small tools that take the manual work out of the books |
+- **Monthly bookkeeping & reconciliation** — bank feeds reconciled, P&L and balance sheet every month
+- **BAS & GST** — BAS prepared from reconciled books, ready for your tax agent
+- **Payroll & Single Touch Payroll** — pay runs, STP reporting, super
+- **Automation & custom tools** — small tools that take the manual work out of the books
 
 ---
 
 ### 🧰 Tools I Use
 
-**Accounting:** ![Xero](https://img.shields.io/badge/-Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white) ![QuickBooks](https://img.shields.io/badge/-QuickBooks-2CA01C?style=for-the-badge) ![Microsoft Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+**Accounting**
 
-**Software I build with:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Xero](https://img.shields.io/badge/-Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white)
+![QuickBooks](https://img.shields.io/badge/-QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Software I build with**
+
+![Python, FastAPI, React and SQLite](https://skillicons.dev/icons?i=py,fastapi,react,sqlite&theme=dark)
 
 ---
 
@@ -57,8 +61,13 @@ Also certified: QuickBooks Online, forensic accounting, business analysis.
 
 ### 📊 GitHub Stats
 
-![Inam's GitHub stats](https://github-stats-extended.vercel.app/api?username=InamAliSher&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117)
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=InamAliSher&layout=compact&langs_count=6&theme=dark&hide_border=true&bg_color=0d1117)
+<table>
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=InamAliSher&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="Inam's GitHub stats" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api/top-langs?username=InamAliSher&layout=compact&langs_count=6&theme=dark&hide_border=true&bg_color=0d1117" alt="Top languages" /></td>
+  </tr>
+</table>
+
 ![GitHub streak](https://streak-stats.demolab.com/?user=InamAliSher&theme=dark&hide_border=true&background=0d1117)
 
 ---
