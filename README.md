@@ -1,6 +1,6 @@
 # 💻 Hi, I'm Inam Ali Sher
 
-**Remote bookkeeper for Australian businesses — and the developer who automates the books.**
+**Remote bookkeeper for Australian businesses, and the developer who automates the books.**
 
 ![Xero](https://img.shields.io/badge/-Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white)
 ![ACCA](https://img.shields.io/badge/-ACCA-9E1B32?style=for-the-badge)
@@ -14,7 +14,7 @@
 
 ### 👨‍💼 About Me
 
-I'm a remote bookkeeper for Australian businesses, working in Xero and QuickBooks Online — full-cycle bookkeeping, payroll, BAS and tax returns, and ATO compliance. I'm a Xero Certified Specialist (Level 3), an ACCA candidate with 10 of 13 exams passed including SBR, and a BSc (Hons) Applied Accounting graduate from Oxford Brookes University (2:1). Alongside bookkeeping I build accounting software: my main project is Bilancio, and I'm also developing a free tool to help students practise audit and accounting through exam-style questions and practical scenarios.
+I'm a remote bookkeeper for Australian businesses, working in Xero and QuickBooks Online on full-cycle bookkeeping, payroll, BAS and tax returns, and ATO compliance. I'm a Xero Certified Specialist (Level 3), an ACCA candidate with 10 of 13 exams passed including SBR, and a BSc (Hons) Applied Accounting graduate from Oxford Brookes University (2:1). Alongside bookkeeping I build accounting software: my main project is Bilancio, and I'm also developing a free tool to help students practise audit and accounting through exam-style questions and practical scenarios.
 
 Also certified: QuickBooks Online, forensic accounting, business analysis.
 
@@ -22,10 +22,10 @@ Also certified: QuickBooks Online, forensic accounting, business analysis.
 
 ### 🧾 What I Do for Australian Businesses
 
-- **Monthly bookkeeping & reconciliation** — bank feeds reconciled, P&L and balance sheet every month
-- **BAS & GST** — BAS prepared from reconciled books, ready for your tax agent
-- **Payroll & Single Touch Payroll** — pay runs, STP reporting, super
-- **Automation & custom tools** — small tools that take the manual work out of the books
+- **Monthly bookkeeping & reconciliation:** bank feeds reconciled, P&L and balance sheet every month
+- **BAS & GST:** BAS prepared from reconciled books, ready for your tax agent
+- **Payroll & Single Touch Payroll:** pay runs, STP reporting, super
+- **Automation & custom tools:** small tools that take the manual work out of the books
 
 ---
 
@@ -45,9 +45,9 @@ Also certified: QuickBooks Online, forensic accounting, business analysis.
 
 ### 🚀 Projects
 
-- [**Bilancio**](https://getbilancio.com) — Accounting software for small businesses, built for Australian bookkeeping
-- [**open-accounting**](https://github.com/InamAliSher/open-accounting) — Local-first accounting for small Australian service firms: AUD/GST, FastAPI and SQLite backend, React frontend, no cloud, no telemetry
-- [**LedgerPath**](https://ledger-path.netlify.app) — Free AI-powered career toolkit for Finance and Accounting professionals: AI resume builder, ATS scanner, payslip generator, and invoice builder
+- [**Bilancio**](https://getbilancio.com): accounting software for small businesses, built for Australian bookkeeping
+- [**open-accounting**](https://github.com/InamAliSher/open-accounting): local-first accounting for small Australian service firms: AUD/GST, FastAPI and SQLite backend, React frontend, no cloud, no telemetry
+- [**LedgerPath**](https://ledger-path.netlify.app): free AI-powered career toolkit for Finance and Accounting professionals: AI resume builder, ATS scanner, payslip generator, and invoice builder
 
 ---
 
